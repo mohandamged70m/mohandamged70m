@@ -11,12 +11,17 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    concurrency:
+      group: snake
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v5
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: mohandamged70m
-          outputs: dist/snake.svg?palette=github-dark&color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd0
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd0
+            dist/snake-light.svg?palette=github&color_snake=orange&color_dots=#9be9a8,#40c463,#30a14e,#216e39,#196127
       - name: Push snake to output branch
         run: |
           git config user.name "github-actions[bot]"
@@ -24,6 +29,7 @@ jobs:
           git checkout --orphan output-tmp
           git rm -rf . || true
           cp dist/snake.svg ./snake.svg
-          git add snake.svg
-          git commit -m "Generate snake animation" || echo "No changes to commit"
+          cp dist/snake-light.svg ./snake-light.svg
+          git add snake.svg snake-light.svg
+          git commit -m "Generate snake animation (light + dark)" || echo "No changes to commit"
           git push origin output-tmp:output --force

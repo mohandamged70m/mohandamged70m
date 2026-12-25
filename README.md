@@ -130,7 +130,11 @@ If you're building something interesting — a frontend, a full-stack app, an AI
 ---
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/mohandamged70m/mohandamged70m/output/snake.svg" alt="snake eating my contributions" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohandamged70m/mohandamged70m/output/snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohandamged70m/mohandamged70m/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/mohandamged70m/mohandamged70m/output/snake.svg" alt="snake eating my contributions" />
+</picture>
 <br/>
 <sub>Frontend focus. Full-stack mindset. Always shipping.</sub>
 </div>
