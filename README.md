@@ -102,29 +102,6 @@ Not my comfort zone yet — and that's the point. I'm learning **Go, Python, and
 
 ---
 
-### 📊 Stats
-
-<div align="center">
-
-| | |
-| :--- | ---: |
-| 🏆 Total contributions (2026) | **1,041** |
-| 💻 Commits (2026) | **993** |
-| 🔀 Pull requests | **28** |
-| 📝 Issues | **0** |
-| 🔥 Longest streak | **60 days** (Jul 1 – Aug 29) |
-| ⚡ Current streak | **8 days** (Dec 18 – 25) |
-
-<sub>Snapshot verified 25 Dec 2026 — the live streak card below keeps updating on its own.</sub>
-
-<br/>
-
-  <img src="https://streak-stats.demolab.com?user=mohandamged70m&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohandamged70m&theme=tokyonight" />
-</div>
-
----
-
 ### 🤝 Open to collaborate
 
 I'm just getting started with collaboration and open source — and I'm all in.
