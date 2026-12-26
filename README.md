@@ -102,6 +102,18 @@ Not my comfort zone yet — and that's the point. I'm learning **Go, Python, and
 
 ---
 
+### 📊 Stats
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=mohandamged70m&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak stats" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohandamged70m&theme=tokyonight" alt="Top languages by commit" />
+  <br/>
+  <sub>Live from GitHub — this section updates itself as I commit. No manual editing.</sub>
+</div>
+
+---
+
 ### 🤝 Open to collaborate
 
 I'm just getting started with collaboration and open source — and I'm all in.
