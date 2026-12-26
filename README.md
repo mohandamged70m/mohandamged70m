@@ -1,11 +1,22 @@
+```bash
+$ whoami
+mohandamged70m — full-stack engineer · frontend-obsessed
+
+$ cat skills.txt
+typescript · next.js · react · node.js · supabase · tailwind
+
+$ uptime
+Shipping in public since 2026 — Talab, lime, Tarteeb and counting.
+
+$ contact --all
+-> mohanddarwish.vercel.app   @   in/mohandamged
+```
+
+<a href="https://mohanddarwish.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=600&color=58a6ff&center=false&vCenter=true&width=435&lines=currently%20shipping%20Talab%20for%20Egyptian%20sellers;building%20full-stack%20depth%3A%20APIs%2C%20auth%2C%20data;learning%20Go%2C%20Python%20and%20NestJS%20in%20the%20open" alt="status" />
+</a>
+
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Mohand+Amgad;Full-Stack+Engineer+%28Frontend-Obsessed%29;I+build+clean%2C+fast%2C+responsive+UIs;Next.js+%2B+TypeScript+is+my+home+turf)](https://git.io/typing-svg)
-
-<p>
-<b>Full-stack engineer with a frontend heart.</b><br/>
-I care about clean UI, real performance, and code that doesn't fall apart after the demo.
-</p>
 
 <p>
   <a href="https://mohanddarwish.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-live-58A6FF?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -136,4 +147,6 @@ If you're building something interesting — a frontend, a full-stack app, an AI
 </picture>
 <br/>
 <sub>Frontend focus. Full-stack mindset. Always shipping.</sub>
+<br/>
+<sub>Profile template: <a href="https://github.com/beydemirfurkan/awesome-github-profile">Monospace CV</a> from awesome-github-profile</sub>
 </div>
