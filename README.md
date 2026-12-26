@@ -105,7 +105,7 @@ Not my comfort zone yet — and that's the point. I'm learning **Go, Python, and
 ### 📊 Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=mohandamged70m&theme=tokyonight&hide_border=true&v=20261225" height="165" alt="GitHub streak stats" />
+  <img src="https://streak-stats.demolab.com?user=mohandamged70m&theme=tokyonight&hide_border=true&v=20261225-2" height="165" alt="GitHub streak stats" />
   <br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohandamged70m&theme=tokyonight" alt="Top languages by commit" />
   <br/>
