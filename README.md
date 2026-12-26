@@ -62,37 +62,6 @@ Not my comfort zone yet — and that's the point. I'm learning **Go, Python, and
 
 ---
 
-### 🚀 Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛍️ <a href="https://github.com/mohandamged70m/Talab">Talab</a></h3>
-      <p>WhatsApp &amp; Instagram order manager for small Egyptian sellers. Capture orders straight from chats, draft replies with AI, manage a catalog and orders board, then export to couriers like Bosta.</p>
-      <p><sub><b>Next.js · TypeScript · Supabase · Clerk · WhatsApp API · AI</b></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌊 <a href="https://github.com/mohandamged70m/lime">lime</a></h3>
-      <p>A calm one-page developer portfolio where the page moves like water — a WebGL ripple bends the text between sections.</p>
-      <p><sub><b>Next.js · React · TypeScript · WebGL · Supabase</b></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧾 <a href="https://github.com/mohandamged70m/Tarteeb">Tarteeb</a></h3>
-      <p>AI-assisted order management for freelancers — paste client messages, get structured orders with tasks.</p>
-      <p><sub><b>TypeScript · AI · Next.js</b></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⌨️ <a href="https://github.com/mohandamged70m/daily-log">studylog</a></h3>
-      <p>A terminal study tracker I built in the open, day by day: log sessions, streaks, weekly reports and CSV/Markdown export — with tests at every step.</p>
-      <p><sub><b>Node.js · CLI · Testing</b></sub></p>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 💡 How I like to work
 
 - **Start from the user's screen**, not the database schema — especially on the devices people actually own.
