@@ -38,7 +38,7 @@ A few things that stay true across everything I ship:
 
 | Now | Building | Next |
 | :--- | :--- | :--- |
-| **Frontend** — senior-level craft in HTML, CSS, JS, TypeScript, Next.js | **Full-stack systems** — APIs, auth, data modeling, background jobs, WhatsApp ingestion | **Cloud & scale** — Docker, deployment pipelines, observability |
+| **Frontend (junior, growing fast)** — solid, shipping-level craft in HTML, CSS, JS, TypeScript, Next.js | **Full-stack systems** — APIs, auth, data modeling, background jobs, WhatsApp ingestion | **Cloud & scale** — Docker, deployment pipelines, observability |
 
 I started where users feel everything, and I'm expanding outward without losing that frontend obsession. Backend isn't a career pivot for me — it's how I make the frontend honest.
 
